@@ -11,7 +11,7 @@ function setup() {
 function draw() {//Draw significa dibuixar
    background(220);//Fons de color gris perqué hi ha un número entre 0 i 255 i el 0 és negre i el 255 és blanc
    let vol = mic.getLevel();
-   let h = map(vol, 0, 1, 0 , 1000);
+   let h = map(vol, 0, 1, 0 , 500);
   print(vol);
   print(h);
   strokeWeight(1)
