@@ -3,7 +3,7 @@ function setup() {
 }
 
 function draw() {//Draw significa dibuixar
-  // background(220);//Fons de color gris perqué hi ha un número entre 0 i 255 i el 0 és negre i el 255 és blanc
+ background(220);//Fons de color gris perqué hi ha un número entre 0 i 255 i el 0 és negre i el 255 és blanc
   let s = sin(frameCount*0.05)*10;
   let boca = sin(frameCount*0.05)*10;
   text("sinus: "+s,20,20);
